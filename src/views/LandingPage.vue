@@ -161,6 +161,8 @@ const features = [
         <BrandMark :size="26" />
         <span class="muted small">© {{ year }} Smatech Group. All rights reserved.</span>
         <span class="spacer" />
+        <RouterLink to="/terms" class="small muted">Terms</RouterLink>
+        <RouterLink to="/privacy" class="small muted">Privacy</RouterLink>
         <RouterLink to="/admin" class="small muted">Admin</RouterLink>
       </div>
     </footer>

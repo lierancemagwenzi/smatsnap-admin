@@ -80,6 +80,9 @@ async function register(payout) {
       <div class="row small"><span class="step">Step 2 of 2</span><span class="spacer" /><button class="btn ghost sm" @click="step = 1"><Icon name="arrowLeft" :size="14" /> Back</button></div>
       <div v-if="error" class="form-error">{{ error }}</div>
       <PayoutForm :name="form.name" :lastname="form.lastname" submit-label="Create account" :busy="busy" @intro="intro = $event" @submit="register" />
+      <p class="small muted center">By creating an account you agree to our
+        <RouterLink to="/terms" target="_blank" class="link">Terms and Conditions</RouterLink> and
+        <RouterLink to="/privacy" target="_blank" class="link">Privacy Policy</RouterLink>.</p>
     </div>
   </AuthShell>
 </template>

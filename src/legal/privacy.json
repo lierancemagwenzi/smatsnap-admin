@@ -1,0 +1,144 @@
+{
+  "title": "Privacy Policy",
+  "sections": [
+    {
+      "title": "Who we are and information we collect",
+      "clauses": [
+        {
+          "html": "Creamob [<strong>registered legal name</strong>] (<strong>registration no. [●]) of [address</strong>] (“Creamob”, “we”, “us”) operates the Creamob website and app at <a href=\"/\">https://creamobpicx.com</a>. We are licensed as a data controller under the Cyber and Data Protection Act [Chapter 12:07] (the “Act”) (licence no. <strong>[●])</strong> and are the data controller for the event galleries we host and for our customer services. Photographers and event organisers may be separate controllers for photographs they take or commission (see section 4). Our Data Protection Officer is [name], [email, telephone and postal address]. This policy applies to visitors, customers and people who appear in photographs, whether or not they hold an account.",
+          "items": []
+        },
+        {
+          "html": "We collect contact and account details, event and gallery references, photographs, order and payment references, support communications, consent records, security logs and device/browser information. Where you separately opt in to facial matching, we process your selfie and a facial template (a mathematical representation of your face) generated from it. We create a facial template from an event photograph only for a person who has given written consent to that event’s facial matching.",
+          "items": []
+        },
+        {
+          "html": "We obtain information directly from you, authorised photographers and event organisers, payment providers and technical systems. Photographs may incidentally show other people or reveal sensitive information. We do not analyse photographs to identify or infer sensitive characteristics, and we process sensitive information only with the written consent required by sections 11 and 12 of the Act or under a statutory exception. You can ask us to restrict or remove any photograph (see section 5).",
+          "items": []
+        },
+        {
+          "html": "We do not need your national ID for routine browsing or purchasing. Limited verification information may be requested where necessary to establish authority for a privacy request, parental consent or a fraud investigation. Payment providers collect payment credentials through their own systems; Creamob receives transaction status, references and information needed for reconciliation.",
+          "items": []
+        },
+        {
+          "html": "We use necessary cookies or equivalent device storage for login, security and shopping functions. Any optional analytics or marketing technologies will be disclosed and subject to the applicable choice or consent controls. See [<strong>cookie settings/notice</strong>].",
+          "items": []
+        }
+      ]
+    },
+    {
+      "title": "Why we process information",
+      "clauses": [
+        {
+          "html": "We process ordinary personal information (section 10 of the Act) to operate authorised galleries, fulfil orders, provide support and manage accounts. Our grounds are: (a) performing our contract with you, or taking steps you request before contracting; (b) complying with legal obligations, such as tax and accounting; (c) your consent, where we ask for it; and (d) our legitimate interests in securing our services, preventing fraud and handling disputes, which we balance against your rights and interests.",
+          "items": []
+        },
+        {
+          "html": "We use photographs for the disclosed gallery and delivery purposes. Venue notices and photographer communications explain collection, access, publication and how to decline or request removal. Permission to take a photograph does not necessarily authorise publication, advertising or biometric processing.",
+          "items": []
+        },
+        {
+          "html": "We process biometric information, including facial templates, only with your specific written consent under section 12 of the Act, or under a strictly applicable statutory exception. Our facial matching service relies on that consent and not on legitimate interests. We obtain consent from each attendee before we index that attendee’s face, and separately from any customer who submits a selfie. We record each consent electronically with its date, the event and the wording shown to you.",
+          "items": []
+        },
+        {
+          "html": "We use order and transaction information to reconcile payments, issue receipts, administer refunds and meet accounting and tax obligations. We may send necessary service communications. Promotional messages and use of someone’s likeness in advertising require separate appropriate permission; you can unsubscribe without losing essential services.",
+          "items": []
+        },
+        {
+          "html": "We do not sell personal data. We do not use, and do not permit our processors to use, your photographs, selfies or facial templates to train AI models, for surveillance, to track you across events, or to infer sensitive characteristics. We make no decision with legal or similarly significant effect about you based solely on facial matching.",
+          "items": []
+        }
+      ]
+    },
+    {
+      "title": "Facial recognition and children",
+      "clauses": [
+        {
+          "html": "Facial matching is optional. After you select an event and give separate written consent, your selfie is converted into a facial template and compared only with eligible, consented faces in that event. Possible matches are shown to you; they are not proof of identity. You can use manual gallery search instead, without providing biometric information.",
+          "items": []
+        },
+        {
+          "html": "Our system generates facial templates only for people who have given written consent for that event. It does not generate templates for anyone else. A searcher’s consent does not extend to other attendees, and attending an event or seeing venue signage is not biometric consent.",
+          "items": []
+        },
+        {
+          "html": "You may withdraw biometric consent at any time, free of charge, through [<strong>account settings or DPO contact</strong>]. We stop future matching based on that consent, remove the relevant active templates and arrange deletion, subject to legally required retention and the backup period described in section 4. Withdrawal does not affect processing lawfully undertaken before withdrawal.",
+          "items": []
+        },
+        {
+          "html": "Our accounts and purchasing services are for adults (18 and over). We process identifiable photographs of children (under 18) only with the permission of a parent or legal guardian and with appropriate safeguards. We do not perform facial matching on children and do not use children’s information for advertising. If that ever changes, we will first update this policy and obtain verified written parental or guardian consent.",
+          "items": []
+        },
+        {
+          "html": "If you believe a child’s photo has been uploaded without valid permission, contact the DPO with the event or image reference. We will prioritise review and may restrict access immediately. We request only information reasonably needed to verify the request.",
+          "items": []
+        }
+      ]
+    },
+    {
+      "title": "Sharing, security and retention",
+      "clauses": [
+        {
+          "html": "Smatech Group (Propsmart Technologies (Pvt) Ltd ) provides and supports our platform and processes personal information on our documented instructions as our data processor. We also use hosting, storage, facial-matching and support providers under written contracts requiring confidentiality, appropriate security and processing only on our instructions. Our current providers and processing locations are: [<strong>table of provider / role / country</strong>].",
+          "items": []
+        },
+        {
+          "html": "Smatpay and its payment partners process payment information under their own applicable privacy notices where they act as independent controllers. Photographers and organisers receive only information needed for their authorised roles; they may be separate controllers for their own lawful activities. We may disclose necessary data to authorities where legally required, or to trusted advisers for lawful claims. Gallery users and purchasers may see authorised images; access is restricted and public indexing is prohibited.",
+          "items": []
+        },
+        {
+          "html": "We use access controls, encryption, restricted staff permissions, logging, secure delivery links, backups and incident response arrangements appropriate to the risk. No system is completely secure. We investigate suspected breaches and notify POTRAZ and affected persons as required by law.",
+          "items": []
+        },
+        {
+          "html": "We retain information only as long as needed, as follows:",
+          "items": [
+            "<strong>Gallery images:</strong> available for seven calendar days (168 hours) from publication. After that, unpurchased images and previews are deleted, and browsing, purchasing and facial matching stop.",
+            "<strong>Purchased images: available only to the purchaser for 48 hours after the gallery expires, then deleted and download links disabled. Please download your images within that time.</strong>",
+            "<strong>Facial templates from event photographs:</strong> deleted when consent is withdrawn or the gallery expires, whichever comes first, even if purchased images remain available.",
+            "<strong>Selfies and query templates:</strong> deleted when the search is completed or abandoned [<strong>and in any case within [●] hours</strong>].",
+            "<strong>Backups:</strong> isolated, not used for ordinary access, and deleted within 30 days. Deletions are reapplied if a backup is restored. An image or template you asked us to delete may therefore remain in an isolated backup for up to 30 days.",
+            "<strong>Account records:</strong> kept while your account is active and for <strong>[●]</strong> months after closure.",
+            "<strong>Financial records:</strong> kept for [<strong>six (6)</strong>] years or as tax law requires.",
+            "<strong>Consent and complaint records:</strong> kept for [●] years after the consent ends or the complaint is closed, to demonstrate compliance.",
+            "<strong>Legal holds:</strong> held separately, with access restricted, until the legal purpose ends."
+          ]
+        },
+        {
+          "html": "Photographers and organisers may keep their own copies as separate controllers under their own policies. We cannot control copies that you or others have downloaded. Any change to these retention periods will be disclosed in advance and will comply with applicable law.",
+          "items": []
+        },
+        {
+          "html": "Some of our processors store or access information outside Zimbabwe, in [<strong>countries</strong>]. We transfer personal information outside Zimbabwe only as sections 28 and 29 of the Act permit, including any required notification or authorisation, and with contractual and security safeguards. Contact our DPO for details of the safeguards for a specific transfer.",
+          "items": []
+        }
+      ]
+    },
+    {
+      "title": "Your rights, complaints and updates",
+      "clauses": [
+        {
+          "html": "Under the Act you may ask to access your information, correct it, have it deleted or restricted, and object to processing. You may withdraw consent at any time, free of charge, and challenge an automated match. We will respond within [<strong>30 days / the period prescribed by law</strong>] and will explain any lawful restriction on your request.",
+          "items": []
+        },
+        {
+          "html": "To exercise your rights or request removal of a photo, contact [<strong>DPO email</strong>] or use [<strong>in-app reporting route</strong>]. Include the event name and image reference where possible. We may ask for proportionate verification of identity or guardianship. We may restrict disputed images during review. We cannot guarantee deletion of copies lawfully downloaded by independent customers, but will take reasonable steps within our control and enforce applicable licence restrictions.",
+          "items": []
+        },
+        {
+          "html": "You may complain to the Data Protection Authority, the Postal and Telecommunications Regulatory Authority of Zimbabwe (POTRAZ), at www.potraz.gov.zw, or seek any other remedy available by law. You do not have to use our internal process first, but we encourage you to contact our DPO so we can try to resolve your concern quickly.",
+          "items": []
+        },
+        {
+          "html": "We may update this policy to reflect changes in law or operations. We will notify you of material changes by email / in-app notice at least [●] days before they take effect, and will seek fresh consent where the law requires it. Earlier versions will be available.",
+          "items": []
+        },
+        {
+          "html": "Legal basis: Cyber and Data Protection Act [Chapter 12:07], in particular sections 10–13 and 28–29, and the Cyber and Data Protection (Licensing of Data Controllers and Appointment of Data Protection Officers) Regulations, 2024 (SI 155 of 2024).",
+          "items": []
+        }
+      ]
+    }
+  ]
+}

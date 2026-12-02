@@ -82,6 +82,12 @@ const themes = [['system', 'System', 'monitor'], ['light', 'Light', 'sun'], ['da
       <RouterLink to="/#download" class="btn">Download</RouterLink>
     </div>
 
+    <div class="card card-pad row wrap">
+      <strong class="grow">Legal</strong>
+      <RouterLink to="/terms" target="_blank" class="btn sm">Terms and Conditions</RouterLink>
+      <RouterLink to="/privacy" target="_blank" class="btn sm">Privacy Policy</RouterLink>
+    </div>
+
     <button class="btn danger lg" @click="confirming = true"><Icon name="logout" :size="16" /> Log out</button>
 
     <ConfirmDialog v-if="confirming" title="Log out?" confirm-label="Log out" danger @confirm="logout" @close="confirming = false"

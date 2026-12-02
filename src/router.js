@@ -7,6 +7,8 @@ import LandingPage from './views/LandingPage.vue';
 
 const routes = [
   { path: '/', name: 'landing', component: LandingPage, meta: { title: 'creaMob — Event photos, found by your face' } },
+  { path: '/terms', name: 'terms', component: () => import('./views/LegalPage.vue'), props: { doc: 'terms' }, meta: { title: 'Terms and Conditions', public: true } },
+  { path: '/privacy', name: 'privacy', component: () => import('./views/LegalPage.vue'), props: { doc: 'privacy' }, meta: { title: 'Privacy Policy', public: true } },
   { path: '/admin/login', name: 'login', component: () => import('./views/admin/LoginView.vue'), meta: { title: 'Admin sign in' } },
   { path: '/admin/set-password', name: 'set-password', component: () => import('./views/admin/SetPasswordView.vue'), meta: { title: 'Set password' } },
   {
@@ -55,7 +57,7 @@ const routes = [
 const router = createRouter({
   history: createWebHistory(),
   routes,
-  scrollBehavior: (to, from, saved) => saved || { top: 0 },
+  scrollBehavior: (to, from, saved) => saved || (to.hash ? { el: to.hash, top: 80 } : { top: 0 }),
 });
 
 router.beforeEach(async (to) => {
@@ -75,7 +77,7 @@ router.beforeEach(async (to) => {
 router.afterEach((to) => {
   const title = to.meta.title || 'creaMob';
   const area = to.path.startsWith('/studio') ? 'creaMob Studio' : 'creaMob Admin';
-  document.title = to.name === 'landing' ? title : `${title} · ${area}`;
+  document.title = to.name === 'landing' ? title : to.meta.public ? `${title} · creaMob` : `${title} · ${area}`;
 });
 
 setSessionLostHandler(() => {
