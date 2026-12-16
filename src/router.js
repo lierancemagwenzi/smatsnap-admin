@@ -9,6 +9,7 @@ const routes = [
   { path: '/', name: 'landing', component: LandingPage, meta: { title: 'creaMob — Event photos, found by your face' } },
   { path: '/terms', name: 'terms', component: () => import('./views/LegalPage.vue'), props: { doc: 'terms' }, meta: { title: 'Terms and Conditions', public: true } },
   { path: '/privacy', name: 'privacy', component: () => import('./views/LegalPage.vue'), props: { doc: 'privacy' }, meta: { title: 'Privacy Policy', public: true } },
+  { path: '/delete-account', name: 'delete-account', component: () => import('./views/DeleteAccountView.vue'), meta: { title: 'Delete your account', public: true } },
   { path: '/admin/login', name: 'login', component: () => import('./views/admin/LoginView.vue'), meta: { title: 'Admin sign in' } },
   { path: '/admin/set-password', name: 'set-password', component: () => import('./views/admin/SetPasswordView.vue'), meta: { title: 'Set password' } },
   {

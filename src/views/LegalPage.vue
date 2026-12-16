@@ -56,6 +56,7 @@ const year = new Date().getFullYear();
         <span class="spacer" />
         <RouterLink to="/terms" class="small muted">Terms</RouterLink>
         <RouterLink to="/privacy" class="small muted">Privacy</RouterLink>
+        <RouterLink to="/delete-account" class="small muted">Delete account</RouterLink>
       </div>
     </footer>
   </div>
