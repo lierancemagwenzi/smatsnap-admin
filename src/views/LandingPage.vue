@@ -157,6 +157,11 @@ const features = [
     </section>
 
     <footer class="footer">
+      <div class="wrap row wrap contact">
+        <a href="tel:+263780174540" class="small muted row"><Icon name="phone" :size="16" />+263 78 017 4540</a>
+        <a href="mailto:info@creamobpicx.com" class="small muted row"><Icon name="mail" :size="16" />info@creamobpicx.com</a>
+        <span class="small muted row"><Icon name="pin" :size="16" />23 Rossal Road, Greendale</span>
+      </div>
       <div class="wrap row wrap">
         <BrandMark :size="26" />
         <span class="muted small">© {{ year }} Smatech Group. All rights reserved.</span>
@@ -247,6 +252,8 @@ h3 { font-size: 17px; font-weight: 700; }
 
 .footer { padding: 28px 0 36px; border-top: 1px solid var(--border); }
 .footer a { text-decoration: none; }
+.contact { gap: 24px; margin-bottom: 18px; }
+.contact .row { gap: 8px; }
 
 @media (max-width: 960px) {
   .hero-grid, .split { grid-template-columns: 1fr; }

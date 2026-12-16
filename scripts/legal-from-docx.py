@@ -58,6 +58,9 @@ def paragraph_html(p):
     out = ''.join(f'<strong>{html.escape(t)}</strong>' if b and t.strip() else html.escape(t) for b, t in parts)
     # Links to our own site become clickable (relative, so they work on any host serving the site).
     out = re.sub(r'https://creamobpicx\.com(/[\w-]+)?', lambda m: f'<a href="{m.group(1) or "/"}">{m.group(0)}</a>', out)
+    # Contact email addresses and +country phone numbers become mailto:/tel: links.
+    out = re.sub(r'[\w.+-]+@[\w-]+(?:\.[\w-]+)+', lambda m: f'<a href="mailto:{m.group(0)}">{m.group(0)}</a>', out)
+    out = re.sub(r'\+\d[\d ]{7,16}\d', lambda m: f'<a href="tel:{m.group(0).replace(" ", "")}">{m.group(0)}</a>', out)
     return re.sub(r'\s+', ' ', out).strip().replace('<strong> ', ' <strong>').replace(' </strong>', '</strong> ')
 
 

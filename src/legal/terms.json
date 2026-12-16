@@ -5,7 +5,7 @@
       "title": "About Creamob and your account",
       "clauses": [
         {
-          "html": "Creamob [<strong>registered legal name] (registration no. [●]) of [address</strong>] (“Creamob”, “we”, “us”) operates the Creamob application and website at <a href=\"/\">https://creamobpicx.com</a> (the “Service”), through which authorised event photographs may be browsed, matched and purchased for digital download. Our platform is supplied and supported by Propsmart Technologies, trading as Smatech Group (“Smatech”). Contact us at [<strong>support email/phone</strong>].",
+          "html": "Creamob of 23 Rossal Road, Greendale (“Creamob”, “we”, “us”) operates the Creamob application and website at <a href=\"/\">https://creamobpicx.com</a> (the “Service”), through which authorised event photographs may be browsed, matched and purchased for digital download. Our platform is supplied and supported by Propsmart Technologies, trading as Smatech Group (“Smatech”). Contact us at <a href=\"mailto:info@creamobpicx.com\">info@creamobpicx.com</a> or <a href=\"tel:+263780174540\">+263 78 017 4540</a>.",
           "items": []
         },
         {
@@ -38,7 +38,7 @@
           "items": []
         },
         {
-          "html": "We create facial templates from event photographs only for people who have given written consent for that event. You may withdraw your consent at any time, free of charge, through [<strong>privacy controls/contact</strong>]. We will stop matching based on that consent, remove the relevant active templates and arrange deletion, subject to the short backup period described in the Privacy Policy. Withdrawal does not affect processing that was lawful before withdrawal. You may continue to use manual browsing.",
+          "html": "We create facial templates from event photographs only for people who have given written consent for that event. You may withdraw your consent at any time, free of charge, by emailing <a href=\"mailto:info@creamobpicx.com\">info@creamobpicx.com</a>. We will stop matching based on that consent, remove the relevant active templates and arrange deletion, subject to the short backup period described in the Privacy Policy. Withdrawal does not affect processing that was lawful before withdrawal. You may continue to use manual browsing.",
           "items": []
         },
         {
@@ -65,10 +65,10 @@
         {
           "html": "<strong>Availability and delivery.</strong>",
           "items": [
-            "Digital images are available for download once payment is confirmed [<strong>and in any case within [●] minutes].</strong>",
+            "Digital images are available for download once payment is confirmed and in any case within 15 minutes<strong>.</strong>",
             "A gallery is available for seven calendar days (168 hours) from publication. After it expires, browsing, facial matching and new purchases stop, and unpurchased images are deleted.",
             "Purchased images remain privately accessible to you, the authorised purchaser, for 48 hours after the gallery expires, not 48 hours from the time of purchase. If you buy late in a gallery’s life, your download window may therefore be short. After that deadline, access ends and active image copies are deleted, subject to lawful retention exceptions and to isolated backups, which are not used for ordinary access and are deleted within 30 days.",
-            "Checkout and receipts state the exact expiry date and time, file format, resolution and licence. We will send you a reminder before your paid access expires [<strong>at least [24]</strong> hours before, by email or in-app notice. Please download and save your files before the deadline, and contact support promptly if delivery fails.",
+            "Checkout and receipts state the exact expiry date and time, file format, resolution and licence. Please download and save your files before the deadline, and contact support promptly if delivery fails.",
             "We cannot restore expired images, except where non-delivery results from our failure, in which case you are entitled to a remedy under clause 3.4.",
             "We may change availability periods for future galleries on advance notice. A change will not reduce the access periods of orders already paid for, subject to mandatory law.",
             "Nothing in this clause limits your statutory remedies for non-delivery or defective content."
@@ -79,7 +79,7 @@
           "items": []
         },
         {
-          "html": "<strong>Refunds.</strong> To the extent the law allows, we do not accept change-of-mind refund requests once a digital image has been successfully made available for download. You remain entitled to a remedy for duplicate charges, non-delivery, defective files and material misdescription, and your statutory cancellation and refund rights are unaffected. Contact support with your order details and we will respond within [●] working days. Approved refunds are normally returned to the original payment method; provider settlement times vary.",
+          "html": "<strong>Refunds.</strong> To the extent the law allows, we do not accept change-of-mind refund requests once a digital image has been successfully made available for download. You remain entitled to a remedy for duplicate charges, non-delivery, defective files and material misdescription, and your statutory cancellation and refund rights are unaffected. Contact support with your order details and we will respond within 24 hours. Approved refunds are normally returned to the original payment method; provider settlement times vary.",
           "items": []
         },
         {
@@ -108,7 +108,7 @@
           "items": []
         },
         {
-          "html": "To report an image, or to ask to be removed from a gallery, send its reference, the event name, your reason and any relevant evidence to [<strong>privacy/takedown email].</strong> We may temporarily restrict access while we assess the report. We aim to acknowledge reports within [●] working days, will request only the identity or authority evidence we need, and will tell you the outcome. Requests concerning children or immediate safety are prioritised.",
+          "html": "To report an image, or to ask to be removed from a gallery, send its reference, the event name, your reason and any relevant evidence to <a href=\"mailto:info@creamobpicx.com\">info@creamobpicx.com</a><strong>.</strong> We may temporarily restrict access while we assess the report. We aim to acknowledge reports within 24 hours, will request only the identity or authority evidence we need, and will tell you the outcome. Requests concerning children or immediate safety are prioritised.",
           "items": []
         }
       ]
@@ -133,11 +133,11 @@
           "items": []
         },
         {
-          "html": "We may update these terms for legal, security or operational reasons. We will notify you of material changes by email / in-app notice at least [●] days before they take effect, except where a shorter period is required by law or security. Changes will not retrospectively reduce rights you have already purchased, and we will seek fresh consent where the law requires it. If you do not accept a change, you may close your account.",
+          "html": "We may update these terms for legal, security or operational reasons. We will notify you of material changes by email / in-app notice at least 7 days before they take effect, except where a shorter period is required by law or security. Changes will not retrospectively reduce rights you have already purchased, and we will seek fresh consent where the law requires it. If you do not accept a change, you may close your account.",
           "items": []
         },
         {
-          "html": "Zimbabwean law applies, without prejudice to mandatory consumer protections. Please contact [<strong>support</strong>] first with any complaint. You may also approach the Consumer Protection Commission, POTRAZ (for privacy matters), or a competent court. No compulsory arbitration limits your consumer remedies.",
+          "html": "Zimbabwean law applies, without prejudice to mandatory consumer protections. Please contact us at <a href=\"mailto:info@creamobpicx.com\">info@creamobpicx.com</a> or <a href=\"tel:+263780174540\">+263 78 017 4540</a> first with any complaint. You may also approach the Consumer Protection Commission, POTRAZ (for privacy matters), or a competent court. No compulsory arbitration limits your consumer remedies.",
           "items": []
         },
         {
