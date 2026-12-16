@@ -4,7 +4,7 @@
 //
 // Admins and photographers each get their own client (own token keys, own accepted user type),
 // so both can be signed in in the same browser.
-export const BASE = (import.meta.env.VITE_API_BASE_URL || 'https://smatsnap-api.strima.co.za/api').replace(/\/+$/, '');
+export const BASE = (import.meta.env.VITE_API_BASE_URL || 'https://api.creamobpicx.com/api').replace(/\/+$/, '');
 
 const storage = {
   get(key) { try { return localStorage.getItem(key); } catch { return null; } },
